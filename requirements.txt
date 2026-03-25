@@ -1,0 +1,21 @@
+# Browser engine
+camoufox[geoip]
+playwright
+
+# Async framework
+asyncio
+
+# Live streaming
+websockets>=12.0
+mss
+Pillow
+
+# MCP server
+mcp>=1.0.0
+
+# Proxy support
+python-dotenv
+
+# Utilities
+aiohttp
+aiofiles
